@@ -62,7 +62,6 @@ int main(void)
         return 1;
     }
 
-    // Ввод элементов
     for (int i = 0; i < n; i++) {
         printf("Введите a[%d]: ", i);
 
@@ -81,7 +80,6 @@ int main(void)
         }
     }
 
-    // Вывод результата
     printf("Наибольшее среднее двух соседних элементов: %.2f\n", max_avg);
     return 0;
 }
